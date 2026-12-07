@@ -1,0 +1,37 @@
+PROJETO APLICADO — OUROFINO S.A.
+Registro da execução técnica e do que ainda precisa ser validado pelo grupo
+
+E01 · Organização
+Foram identificadas a base financeira, as fontes oficiais e os arquivos de
+trabalho. A aprovação da empresa e do setor, a lista dos integrantes e o
+prazo e horário da turma precisam ser confirmados no canal do professor/AVA.
+
+E02–E06 · Planilha
+Cada versão foi salva e reaberta antes de avançar. As quatro primeiras
+versões estão em Revisoes/. A versão E06 é Ourofino_Modelo_Financeiro.xlsx.
+Foram verificados os saldos históricos, o giro de estoque, o ROE, o fluxo
+incremental, o VPL, a TIR, os paybacks e o cronograma Price. No pro forma,
+foram conferidos o fechamento do balanço, a movimentação do PL, o saldo
+da dívida e a conciliação do caixa em cada período.
+
+E07 · PowerPoint
+Ourofino_Projeto_Aplicado_v2.pptx é a versão editável. Abre com o perfil da
+empresa e o resumo executivo, seguidos do diagnóstico, da decisão de
+investimento, das fontes e da memória para arguição.
+Os slides da fala têm notas com pauta e tempos sugeridos que somam 25 min.
+
+E08 · Conformidade PPTX/XLSX
+A checagem técnica reabriu o PowerPoint e a planilha e confrontou 322
+ocorrências de dados transferidos. Conferencia_PPTX_XLSX_v2.csv registra slide,
+elemento, aba, célula, valor e resultado. Uma nova alteração na planilha
+ou nos dados apresentados exige repetir esta conferência.
+
+E09 · Revisão e entrega
+Foram conferidas a integridade dos arquivos, a fidelidade dos dados e a
+legibilidade estimada com uma fonte local. Ainda falta abrir e ensaiar
+no PowerPoint com todos os integrantes (25 min de fala e 15 de arguição),
+aplicar a rubrica em revisão cruzada pelo grupo e resolver eventuais
+não conformidades. Não foi atribuída nota interna em nome do grupo.
+
+O usuário decide se submete o próprio PPTX ou um PDF exportado após a
+aprovação. Nenhum arquivo foi enviado ao AVA.

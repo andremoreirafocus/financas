@@ -1,0 +1,370 @@
+﻿Slide;Elemento;Linha na tabela (base zero);Coluna (base zero);Aba;Célula;Texto no PowerPoint;Valor no Excel;Resultado
+1;Dados 7;;;Histórico;B5;R$ 1.224,99 mi;1224.992;Conforme
+1;Dados 8;;;Histórico;B47;73,6%;0.735656232857031;Conforme
+1;Dados 9;;;Histórico;B46;19,5%;0.19535671628974471;Conforme
+1;Tabela 14;1;2;Histórico;B29;901,2;901.173;Conforme
+1;Tabela 14;1;3;Histórico;C29;739,3;739.292;Conforme
+1;Tabela 14;2;2;Histórico;B30;172,4;172.377;Conforme
+1;Tabela 14;2;3;Histórico;C30;156,1;156.138;Conforme
+1;Tabela 14;3;2;Histórico;B31;151,4;151.442;Conforme
+1;Tabela 14;3;3;Histórico;C31;129,4;129.362;Conforme
+2;Dados 33;;;Histórico;B32;R$ 49,60 mi;49.598;Conforme
+2;Dados 34;;;Histórico;B56;18,0%;0.18;Conforme
+2;Dados 35;;;Histórico;B58;20,0%;0.2;Conforme
+2;Tabela 8;1;1;Histórico;B5;1.225,0;1224.992;Conforme
+2;Tabela 8;1;2;Histórico;C5;1.024,8;1024.792;Conforme
+2;Tabela 8;1;3;Histórico;E5;+19,5%;0.19535671628974471;Conforme
+2;Tabela 8;2;1;Histórico;B7;633,0;633.0169999999999;Conforme
+2;Tabela 8;2;2;Histórico;C7;517,7;517.685;Conforme
+2;Tabela 8;2;3;Histórico;E7;+22,3%;0.22278412548171178;Conforme
+2;Tabela 8;3;1;Histórico;B35;51,68%;0.5167519461351584;Conforme
+2;Tabela 8;3;2;Histórico;C35;50,52%;0.5051610473149674;Conforme
+2;Tabela 8;3;3;Histórico;E35;+1,16 p.p.;1.1590898820191042;Conforme
+2;Tabela 8;4;1;Histórico;B8;236,5;236.474;Conforme
+2;Tabela 8;4;2;Histórico;C8;186,8;186.832;Conforme
+2;Tabela 8;4;3;Histórico;E8;+26,6%;0.2657039479318317;Conforme
+2;Tabela 8;5;1;Histórico;B36;19,30%;0.19304126067762076;Conforme
+2;Tabela 8;5;2;Histórico;C36;18,23%;0.18231211797125663;Conforme
+2;Tabela 8;5;3;Histórico;E36;+1,07 p.p.;1.0729142706364132;Conforme
+2;Tabela 8;6;1;Histórico;B10;274,8;274.78;Conforme
+2;Tabela 8;6;2;Histórico;C10;224,5;224.515;Conforme
+2;Tabela 8;6;3;Histórico;E10;+22,4%;0.223882591363606;Conforme
+2;Tabela 8;7;1;Histórico;B37;22,43%;0.2243116689741647;Conforme
+2;Tabela 8;7;2;Histórico;C37;21,91%;0.21908348230665345;Conforme
+2;Tabela 8;7;3;Histórico;E37;+0,52 p.p.;0.5228186667511264;Conforme
+2;Tabela 8;8;1;Histórico;B11;222,3;222.311;Conforme
+2;Tabela 8;8;2;Histórico;C11;134,3;134.329;Conforme
+2;Tabela 8;8;3;Histórico;E11;+65,5%;0.6549739817909759;Conforme
+2;Tabela 8;9;1;Histórico;B38;18,15%;0.18147955251952666;Conforme
+2;Tabela 8;9;2;Histórico;C38;13,11%;0.13107928242999556;Conforme
+2;Tabela 8;9;3;Histórico;E38;+5,04 p.p.;5.0400270089531105;Conforme
+2;Tabela 8;10;1;Histórico;B42;14,20%;0.14197718514620436;Conforme
+2;Tabela 8;10;2;Histórico;C42;9,70%;0.09700904018614782;Conforme
+2;Tabela 8;10;3;Histórico;E42;+4,50 p.p.;4.496814496005654;Conforme
+2;Tabela 8;11;1;Histórico;B43;27,90%;0.27898481157848903;Conforme
+2;Tabela 8;11;2;Histórico;C43;17,76%;0.1775854387581486;Conforme
+2;Tabela 8;11;3;Histórico;E43;+10,14 p.p.;10.139937282034042;Conforme
+3;Dados 48;;;Histórico;B39;3,55×;3.553230717948896;Conforme
+3;Tabela 13;1;1;Histórico;B40;1,95×;1.9495820736261782;Conforme
+3;Tabela 13;1;2;Histórico;C40;1,96×;1.9614408713612699;Conforme
+3;Tabela 13;1;3;Histórico;E40;-0,6%;-0.006045962388283255;Conforme
+3;Tabela 13;2;1;Histórico;B39;3,55×;3.553230717948896;Conforme
+3;Tabela 13;2;2;Histórico;C39;3,06×;3.061210966335342;Conforme
+3;Tabela 13;2;3;Histórico;E39;+16,1%;0.16072716223232542;Conforme
+3;Tabela 8;1;1;Histórico;B13;1.023,3;1023.334;Conforme
+3;Tabela 8;1;2;Histórico;C13;891,6;891.593;Conforme
+3;Tabela 8;1;3;Histórico;E13;+14,8%;0.14775912327710072;Conforme
+3;Tabela 8;2;1;Histórico;B48;542,5;542.4879999999999;Conforme
+3;Tabela 8;2;2;Histórico;C48;493,1;493.11299999999994;Conforme
+3;Tabela 8;2;3;Histórico;E48;+10,0%;0.10012917931589715;Conforme
+3;Tabela 8;3;1;Histórico;B12;1.565,8;1565.822;Conforme
+3;Tabela 8;3;2;Histórico;C12;1.384,7;1384.706;Conforme
+3;Tabela 8;3;3;Histórico;E12;+13,1%;0.13079744003420224;Conforme
+3;Tabela 8;4;1;Histórico;B49;50,89%;0.5089065040598485;Conforme
+3;Tabela 8;4;2;Histórico;C49;54,63%;0.5462668609798759;Conforme
+3;Tabela 8;4;3;Histórico;E49;-3,74 p.p.;-3.736035692002737;Conforme
+3;Tabela 8;5;1;Histórico;B41;49,11%;0.49109349594015156;Conforme
+3;Tabela 8;5;2;Histórico;C41;45,37%;0.4537331390201242;Conforme
+3;Tabela 8;5;3;Histórico;E41;+3,74 p.p.;3.736035692002737;Conforme
+3;Tabela 8;6;1;Histórico;B44;238,8;238.76200000000003;Conforme
+3;Tabela 8;6;2;Histórico;C44;125,4;125.39699999999999;Conforme
+3;Tabela 8;6;3;Histórico;E44;+90,4%;0.9040487411979556;Conforme
+4;Tabela 8;1;1;Histórico;B23;99,9;99.914;Conforme
+4;Tabela 8;1;2;Histórico;C23;73,9;73.936;Conforme
+4;Tabela 8;1;3;Histórico;E23;+35,1%;0.35135793118372627;Conforme
+4;Tabela 8;2;1;Histórico;B24;-41,8;-41.77;Conforme
+4;Tabela 8;2;2;Histórico;C24;-42,9;-42.884;Conforme
+4;Tabela 8;2;3;Histórico;E24;-2,6%;-0.02597705437925557;Conforme
+4;Tabela 8;3;1;Histórico;B25;-40,6;-40.646;Conforme
+4;Tabela 8;3;2;Histórico;C25;-102,2;-102.167;Conforme
+4;Tabela 8;3;3;Histórico;E25;-60,2%;-0.6021611675002692;Conforme
+4;Tabela 8;4;1;Histórico;B45;58,1;58.144;Conforme
+4;Tabela 8;4;2;Histórico;C45;31,1;31.052000000000007;Conforme
+4;Tabela 8;4;3;Histórico;E45;+87,2%;0.8724719824809992;Conforme
+4;Tabela 8;5;1;Histórico;B14;250,8;250.821;Conforme
+4;Tabela 8;5;2;Histórico;C14;234,0;233.957;Conforme
+4;Tabela 8;5;3;Histórico;E14;+7,2%;0.07208162183649125;Conforme
+5;Dados 63;;;Histórico;B47;73,6%;0.735656232857031;Conforme
+5;Dados 64;;;Premissas;B5;R$ 48,00 mi;48;Conforme
+6;Dados 65;;;Dimensionamento;B5;250;250;Conforme
+6;Dados 66;;;Dimensionamento;B6;6;6;Conforme
+6;Dados 67;;;Dimensionamento;B7;1.000;1000;Conforme
+6;Dados 68;;;Dimensionamento;B8;1.500.000;1500000;Conforme
+6;Tabela 23;1;1;Fluxo base;C5;600;600.0;Conforme
+6;Tabela 23;1;2;Fluxo base;D5;800;800.0;Conforme
+6;Tabela 23;1;3;Fluxo base;E5;1.000;1000.0;Conforme
+6;Tabela 23;1;4;Fluxo base;F5;1.100;1100.0;Conforme
+6;Tabela 23;1;5;Fluxo base;G5;1.200;1200.0;Conforme
+6;Tabela 23;2;1;Dimensionamento;B17;40,0%;0.4;Conforme
+6;Tabela 23;2;2;Dimensionamento;C17;53,3%;0.5333333333333333;Conforme
+6;Tabela 23;2;3;Dimensionamento;D17;66,7%;0.6666666666666666;Conforme
+6;Tabela 23;2;4;Dimensionamento;E17;73,3%;0.7333333333333333;Conforme
+6;Tabela 23;2;5;Dimensionamento;F17;80,0%;0.8;Conforme
+6;Tabela 23;3;1;Fluxo base;C6;45,0;45.0;Conforme
+6;Tabela 23;3;2;Fluxo base;D6;60,0;60.0;Conforme
+6;Tabela 23;3;3;Fluxo base;E6;75,0;75.0;Conforme
+6;Tabela 23;3;4;Fluxo base;F6;82,5;82.5;Conforme
+6;Tabela 23;3;5;Fluxo base;G6;90,0;90.0;Conforme
+6;Tabela 24;1;0;Dimensionamento;B9;40,0%;0.4;Conforme
+6;Tabela 24;1;1;Dimensionamento;B10;200.000;200000;Conforme
+6;Tabela 24;1;2;Dimensionamento;B11;100.000;100000;Conforme
+7;Dados 87;;;Dimensionamento;B16;600.000;600000.0;Conforme
+7;Dados 88;;;Premissas;B6;75,00;75;Conforme
+7;Tabela 16;1;1;Fluxo base;C6;45,00;45.0;Conforme
+7;Tabela 16;2;1;Fluxo base;C7;26,10;26.099999999999998;Conforme
+7;Tabela 16;3;1;Fluxo base;C8;8,00;8;Conforme
+7;Tabela 16;4;1;Fluxo base;C9;10,90;10.900000000000002;Conforme
+7;Tabela 16;5;1;Fluxo base;C12;0,44;0.4420000000000009;Conforme
+7;Tabela 16;6;1;Fluxo base;C15;5,40;5.3999999999999995;Conforme
+7;Tabela 16;7;1;Fluxo base;C20;5,06;5.0580000000000025;Conforme
+8;Dados 106;;;Premissas;B14;15,0%;0.15;Conforme
+8;Dados 107;;;Viabilidade;B10;8,05%;0.08046271499644495;Conforme
+8;Tabela 8;1;1;Viabilidade;B5;16,0%;0.16;Conforme
+8;Tabela 8;1;2;Viabilidade;C5;16,0%;0.16;Conforme
+8;Tabela 8;2;1;Viabilidade;B6;4,67;4.667789080221709;Conforme
+8;Tabela 8;2;2;Viabilidade;C6;-4,03;-4.033984928574684;Conforme
+8;Tabela 8;3;1;Viabilidade;B7;19,13%;0.1913439263610185;Conforme
+8;Tabela 8;3;2;Viabilidade;C7;13,17%;0.13166631555648423;Conforme
+8;Tabela 8;4;1;Viabilidade;B8;3,66 anos;3.6591490001503533;Conforme
+8;Tabela 8;4;2;Viabilidade;C8;4,09 anos;4.0869157673385175;Conforme
+8;Tabela 8;5;1;Viabilidade;B9;4,72 anos;4.723614347821379;Conforme
+8;Tabela 8;5;2;Viabilidade;C9;Não atingido;Não atingido;Conforme
+9;Dados 120;;;Financiamento;C19;0,51×;0.5102543188113411;Conforme
+9;Dados 121;;;Premissas;B18;R$ 225,00 mi;225;Conforme
+9;Tabela 17;1;0;Premissas;B16;18,0%;0.18;Conforme
+9;Tabela 17;1;1;Premissas;B17;48;48;Conforme
+9;Tabela 17;1;2;Financiamento;C11;0,826;0.8260586622410216;Conforme
+9;Tabela 17;1;3;Premissas;B19;19,0%;0.19;Conforme
+9;Tabela 8;1;1;Financiamento;B7;48,0;48;Conforme
+9;Tabela 8;1;2;Financiamento;C7;19,2;19.200000000000003;Conforme
+9;Tabela 8;2;1;Financiamento;B6;0,0;0;Conforme
+9;Tabela 8;2;2;Financiamento;C6;28,8;28.799999999999997;Conforme
+9;Tabela 8;3;2;Premissas;B15;60,0%;0.6;Conforme
+9;Tabela 8;4;1;Financiamento;B8;202,8;202.821;Conforme
+9;Tabela 8;4;2;Financiamento;C8;231,6;231.62099999999998;Conforme
+9;Tabela 8;5;1;Financiamento;B16;202,8;202.821;Conforme
+9;Tabela 8;5;2;Financiamento;C16;228,3;228.25911032931538;Conforme
+9;Tabela 8;6;1;Financiamento;B17;202,8;202.821;Conforme
+9;Tabela 8;6;2;Financiamento;C17;227,2;227.1980103293154;Conforme
+9;Tabela 8;7;2;Financiamento;C12;10,85;10.850815787569056;Conforme
+10;Tabela 8;1;1;Pro forma;B5;250,8;250.821;Conforme
+10;Tabela 8;1;2;Pro forma;C5;231,6;231.62099999999998;Conforme
+10;Tabela 8;1;3;Pro forma;D5;228,3;228.25911032931538;Conforme
+10;Tabela 8;1;4;Pro forma;H5;285,9;285.93246158020435;Conforme
+10;Tabela 8;2;1;Pro forma;B44;489,6;489.583;Conforme
+10;Tabela 8;2;2;Pro forma;C44;518,4;518.383;Conforme
+10;Tabela 8;2;3;Pro forma;D44;512,9;512.8609262772479;Conforme
+10;Tabela 8;2;4;Pro forma;H44;489,6;489.583;Conforme
+10;Tabela 8;3;1;Pro forma;B33;3,55×;3.553230717948896;Conforme
+10;Tabela 8;3;2;Pro forma;C33;3,42×;3.4209712622063138;Conforme
+10;Tabela 8;3;3;Pro forma;D33;3,42×;3.416345914787578;Conforme
+10;Tabela 8;3;4;Pro forma;H33;3,68×;3.6751450917885853;Conforme
+10;Tabela 8;4;1;Pro forma;B34;49,11%;0.49109349594015156;Conforme
+10;Tabela 8;4;2;Pro forma;C34;50,03%;0.5002847069713073;Conforme
+10;Tabela 8;4;3;Pro forma;D34;49,92%;0.4991889854208846;Conforme
+10;Tabela 8;4;4;Pro forma;H34;48,03%;0.4803228981428071;Conforme
+10;Tabela 8;5;1;Pro forma;B23;222,3;222.311;Conforme
+10;Tabela 8;5;3;Pro forma;D23;142,7;142.6750840520674;Conforme
+10;Tabela 8;5;4;Pro forma;H23;160,7;160.68689999999998;Conforme
+10;Tabela 8;6;3;Pro forma;D37;-2,0;-2.0398159479325515;Conforme
+10;Tabela 8;6;4;Pro forma;H37;16,0;15.972;Conforme
+13;Tabela 8;1;1;Premissas;B5;48,0;48;Conforme
+13;Tabela 8;2;1;Premissas;B11;5;5;Conforme
+13;Tabela 8;3;1;Premissas;B6;75,0;75;Conforme
+13;Tabela 8;4;1;Premissas;B7;58,0%;0.58;Conforme
+13;Tabela 8;5;1;Premissas;B8;8,0;8;Conforme
+13;Tabela 8;6;1;Premissas;B9;12,0%;0.12;Conforme
+13;Tabela 8;7;1;Premissas;B10;34,0%;0.34;Conforme
+13;Tabela 8;8;1;Premissas;B12;4,0;4;Conforme
+14;Tabela 8;1;1;Pro forma;B5;250,8;250.821;Conforme
+14;Tabela 8;1;2;Pro forma;C5;231,6;231.62099999999998;Conforme
+14;Tabela 8;1;3;Pro forma;D5;228,3;228.25911032931538;Conforme
+14;Tabela 8;1;4;Pro forma;E5;232,3;232.31726974679836;Conforme
+14;Tabela 8;1;5;Pro forma;F5;240,1;240.1346470883191;Conforme
+14;Tabela 8;1;6;Pro forma;G5;250,5;250.46046158020437;Conforme
+14;Tabela 8;1;7;Pro forma;H5;285,9;285.93246158020435;Conforme
+14;Tabela 8;2;1;Pro forma;B6;772,5;772.5129999999999;Conforme
+14;Tabela 8;2;2;Pro forma;C6;772,5;772.5129999999999;Conforme
+14;Tabela 8;2;3;Pro forma;D6;777,9;777.9129999999999;Conforme
+14;Tabela 8;2;4;Pro forma;E6;779,7;779.713;Conforme
+14;Tabela 8;2;5;Pro forma;F6;781,5;781.5129999999999;Conforme
+14;Tabela 8;2;6;Pro forma;G6;782,4;782.4129999999999;Conforme
+14;Tabela 8;2;7;Pro forma;H6;772,5;772.5129999999999;Conforme
+14;Tabela 8;3;1;Pro forma;B7;1.023,3;1023.334;Conforme
+14;Tabela 8;3;2;Pro forma;C7;1.004,1;1004.1339999999999;Conforme
+14;Tabela 8;3;3;Pro forma;D7;1.006,2;1006.1721103293153;Conforme
+14;Tabela 8;3;4;Pro forma;E7;1.012,0;1012.0302697467984;Conforme
+14;Tabela 8;3;5;Pro forma;F7;1.021,6;1021.647647088319;Conforme
+14;Tabela 8;3;6;Pro forma;G7;1.032,9;1032.8734615802043;Conforme
+14;Tabela 8;3;7;Pro forma;H7;1.058,4;1058.4454615802042;Conforme
+14;Tabela 8;4;1;Pro forma;B8;542,5;542.4879999999999;Conforme
+14;Tabela 8;4;2;Pro forma;C8;590,5;590.4879999999999;Conforme
+14;Tabela 8;4;3;Pro forma;D8;580,9;580.8879999999999;Conforme
+14;Tabela 8;4;4;Pro forma;E8;571,3;571.2879999999999;Conforme
+14;Tabela 8;4;5;Pro forma;F8;561,7;561.688;Conforme
+14;Tabela 8;4;6;Pro forma;G8;552,1;552.088;Conforme
+14;Tabela 8;4;7;Pro forma;H8;542,5;542.4879999999999;Conforme
+14;Tabela 8;5;1;Pro forma;B9;1.565,8;1565.822;Conforme
+14;Tabela 8;5;2;Pro forma;C9;1.594,6;1594.6219999999998;Conforme
+14;Tabela 8;5;3;Pro forma;D9;1.587,1;1587.0601103293152;Conforme
+14;Tabela 8;5;4;Pro forma;E9;1.583,3;1583.3182697467983;Conforme
+14;Tabela 8;5;5;Pro forma;F9;1.583,3;1583.335647088319;Conforme
+14;Tabela 8;5;6;Pro forma;G9;1.585,0;1584.9614615802043;Conforme
+14;Tabela 8;5;7;Pro forma;H9;1.600,9;1600.933461580204;Conforme
+14;Tabela 8;6;1;Pro forma;B10;288,0;288.001;Conforme
+14;Tabela 8;6;2;Pro forma;C10;293,5;293.52307372275203;Conforme
+14;Tabela 8;6;3;Pro forma;D10;294,5;294.5170469928474;Conforme
+14;Tabela 8;6;4;Pro forma;E10;295,7;295.6899354515599;Conforme
+14;Tabela 8;6;5;Pro forma;F10;297,1;297.07394383284065;Conforme
+14;Tabela 8;6;6;Pro forma;G10;288,0;288.001;Conforme
+14;Tabela 8;6;7;Pro forma;H10;288,0;288.001;Conforme
+14;Tabela 8;7;1;Pro forma;B11;481,0;480.964;Conforme
+14;Tabela 8;7;2;Pro forma;C11;504,2;504.24192627724796;Conforme
+14;Tabela 8;7;3;Pro forma;D11;497,7;497.72587928440055;Conforme
+14;Tabela 8;7;4;Pro forma;E11;490,0;490.0369438328407;Conforme
+14;Tabela 8;7;5;Pro forma;F11;481,0;480.964;Conforme
+14;Tabela 8;7;6;Pro forma;G11;481,0;480.964;Conforme
+14;Tabela 8;7;7;Pro forma;H11;481,0;480.964;Conforme
+14;Tabela 8;8;1;Pro forma;B12;796,9;796.857;Conforme
+14;Tabela 8;8;2;Pro forma;C12;796,9;796.857;Conforme
+14;Tabela 8;8;3;Pro forma;D12;794,8;794.8171840520674;Conforme
+14;Tabela 8;8;4;Pro forma;E12;797,6;797.5913904623978;Conforme
+14;Tabela 8;8;5;Pro forma;F12;805,3;805.2977032554785;Conforme
+14;Tabela 8;8;6;Pro forma;G12;816,0;815.9964615802045;Conforme
+14;Tabela 8;8;7;Pro forma;H12;832,0;831.9684615802046;Conforme
+14;Tabela 8;9;1;Pro forma;B13;0,0;0.0;Conforme
+14;Tabela 8;9;2;Pro forma;C13;0,0;-2.2737367544323206e-13;Conforme
+14;Tabela 8;9;3;Pro forma;D13;0,0;-1.1368683772161603e-13;Conforme
+14;Tabela 8;9;4;Pro forma;E13;0,0;-2.2737367544323206e-13;Conforme
+14;Tabela 8;9;5;Pro forma;F13;0,0;1.1368683772161603e-13;Conforme
+14;Tabela 8;9;6;Pro forma;G13;0,0;-1.1368683772161603e-13;Conforme
+14;Tabela 8;9;7;Pro forma;H13;0,0;-4.547473508864641e-13;Conforme
+15;Tabela 8;1;1;Pro forma;B15;1.225,0;1224.992;Conforme
+15;Tabela 8;1;2;Pro forma;D15;1.270,0;1269.992;Conforme
+15;Tabela 8;1;3;Pro forma;E15;1.285,0;1284.992;Conforme
+15;Tabela 8;1;4;Pro forma;F15;1.300,0;1299.992;Conforme
+15;Tabela 8;1;5;Pro forma;G15;1.307,5;1307.492;Conforme
+15;Tabela 8;1;6;Pro forma;H15;1.315,0;1314.992;Conforme
+15;Tabela 8;2;1;Pro forma;B16;274,8;274.78;Conforme
+15;Tabela 8;2;2;Pro forma;D16;285,7;285.67999999999995;Conforme
+15;Tabela 8;2;3;Pro forma;E16;292,0;291.97999999999996;Conforme
+15;Tabela 8;2;4;Pro forma;F16;298,3;298.28;Conforme
+15;Tabela 8;2;5;Pro forma;G16;301,4;301.42999999999995;Conforme
+15;Tabela 8;2;6;Pro forma;H16;304,6;304.58;Conforme
+15;Tabela 8;3;1;Pro forma;B17;38,3;38.306;Conforme
+15;Tabela 8;3;2;Pro forma;D17;47,9;47.906;Conforme
+15;Tabela 8;3;3;Pro forma;E17;47,9;47.906;Conforme
+15;Tabela 8;3;4;Pro forma;F17;47,9;47.906;Conforme
+15;Tabela 8;3;5;Pro forma;G17;47,9;47.906;Conforme
+15;Tabela 8;3;6;Pro forma;H17;47,9;47.906;Conforme
+15;Tabela 8;4;1;Pro forma;B18;236,5;236.474;Conforme
+15;Tabela 8;4;2;Pro forma;D18;237,8;237.77399999999994;Conforme
+15;Tabela 8;4;3;Pro forma;E18;244,1;244.07399999999996;Conforme
+15;Tabela 8;4;4;Pro forma;F18;250,4;250.37399999999997;Conforme
+15;Tabela 8;4;5;Pro forma;G18;253,5;253.52399999999994;Conforme
+15;Tabela 8;4;6;Pro forma;H18;256,7;256.674;Conforme
+15;Tabela 8;5;1;Pro forma;B19;-17,2;-17.209;Conforme
+15;Tabela 8;5;2;Pro forma;D19;-21,6;-21.59963022414023;Conforme
+15;Tabela 8;5;3;Pro forma;E19;-20,6;-20.605656954044875;Conforme
+15;Tabela 8;5;4;Pro forma;F19;-19,4;-19.432768495332358;Conforme
+15;Tabela 8;5;5;Pro forma;G19;-18,0;-18.04876011405159;Conforme
+15;Tabela 8;5;6;Pro forma;H19;-17,2;-17.209;Conforme
+15;Tabela 8;6;1;Pro forma;B20;0,0;0;Conforme
+15;Tabela 8;6;2;Pro forma;D20;0,0;0;Conforme
+15;Tabela 8;6;3;Pro forma;E20;0,0;0;Conforme
+15;Tabela 8;6;4;Pro forma;F20;0,0;0;Conforme
+15;Tabela 8;6;5;Pro forma;G20;0,0;0;Conforme
+15;Tabela 8;6;6;Pro forma;H20;4,0;4;Conforme
+15;Tabela 8;7;1;Pro forma;B21;219,3;219.265;Conforme
+15;Tabela 8;7;2;Pro forma;D21;216,2;216.1743697758597;Conforme
+15;Tabela 8;7;3;Pro forma;E21;223,5;223.46834304595507;Conforme
+15;Tabela 8;7;4;Pro forma;F21;230,9;230.9412315046676;Conforme
+15;Tabela 8;7;5;Pro forma;G21;235,5;235.47523988594835;Conforme
+15;Tabela 8;7;6;Pro forma;H21;243,5;243.46499999999997;Conforme
+15;Tabela 8;8;1;Pro forma;B22;3,0;3.046000000000017;Conforme
+15;Tabela 8;8;2;Pro forma;D22;-73,5;-73.4992857237923;Conforme
+15;Tabela 8;8;3;Pro forma;E22;-76,0;-75.97923663562473;Conforme
+15;Tabela 8;8;4;Pro forma;F22;-78,5;-78.52001871158699;Conforme
+15;Tabela 8;8;5;Pro forma;G22;-80,1;-80.06158156122244;Conforme
+15;Tabela 8;8;6;Pro forma;H22;-82,8;-82.7781;Conforme
+15;Tabela 8;9;1;Pro forma;B23;222,3;222.311;Conforme
+15;Tabela 8;9;2;Pro forma;D23;142,7;142.6750840520674;Conforme
+15;Tabela 8;9;3;Pro forma;E23;147,5;147.48910641033035;Conforme
+15;Tabela 8;9;4;Pro forma;F23;152,4;152.4212127930806;Conforme
+15;Tabela 8;9;5;Pro forma;G23;155,4;155.41365832472593;Conforme
+15;Tabela 8;9;6;Pro forma;H23;160,7;160.68689999999998;Conforme
+16;Tabela 8;1;1;Pro forma;B25;234,0;233.957;Conforme
+16;Tabela 8;1;2;Pro forma;C25;250,8;250.821;Conforme
+16;Tabela 8;1;3;Pro forma;D25;231,6;231.62099999999998;Conforme
+16;Tabela 8;1;4;Pro forma;E25;228,3;228.25911032931538;Conforme
+16;Tabela 8;1;5;Pro forma;F25;232,3;232.31726974679836;Conforme
+16;Tabela 8;1;6;Pro forma;G25;240,1;240.1346470883191;Conforme
+16;Tabela 8;1;7;Pro forma;H25;250,5;250.46046158020437;Conforme
+16;Tabela 8;2;1;Pro forma;B26;99,9;99.914;Conforme
+16;Tabela 8;2;2;Pro forma;C26;0,0;0;Conforme
+16;Tabela 8;2;3;Pro forma;D26;185,2;185.1810840520674;Conforme
+16;Tabela 8;2;4;Pro forma;E26;193,6;193.59510641033035;Conforme
+16;Tabela 8;2;5;Pro forma;F26;198,5;198.5272127930806;Conforme
+16;Tabela 8;2;6;Pro forma;G26;202,4;202.41965832472593;Conforme
+16;Tabela 8;2;7;Pro forma;H26;214,5;214.4929;Conforme
+16;Tabela 8;3;1;Pro forma;B27;-41,8;-41.77;Conforme
+16;Tabela 8;3;2;Pro forma;C27;-48,0;-48;Conforme
+16;Tabela 8;3;3;Pro forma;D27;-38,3;-38.306;Conforme
+16;Tabela 8;3;4;Pro forma;E27;-38,3;-38.306;Conforme
+16;Tabela 8;3;5;Pro forma;F27;-38,3;-38.306;Conforme
+16;Tabela 8;3;6;Pro forma;G27;-38,3;-38.306;Conforme
+16;Tabela 8;3;7;Pro forma;H27;-34,3;-34.306;Conforme
+16;Tabela 8;4;1;Pro forma;B28;-40,6;-40.646;Conforme
+16;Tabela 8;4;2;Pro forma;C28;28,8;28.799999999999997;Conforme
+16;Tabela 8;4;3;Pro forma;D28;-150,2;-150.236973722752;Conforme
+16;Tabela 8;4;4;Pro forma;E28;-151,2;-151.23094699284735;Conforme
+16;Tabela 8;4;5;Pro forma;F28;-152,4;-152.40383545155987;Conforme
+16;Tabela 8;4;6;Pro forma;G28;-153,8;-153.78784383284065;Conforme
+16;Tabela 8;4;7;Pro forma;H28;-144,7;-144.71489999999997;Conforme
+16;Tabela 8;5;1;Pro forma;B29;-0,6;-0.634;Conforme
+16;Tabela 8;5;2;Pro forma;C29;0,0;0;Conforme
+16;Tabela 8;5;3;Pro forma;D29;0,0;0;Conforme
+16;Tabela 8;5;4;Pro forma;E29;0,0;0;Conforme
+16;Tabela 8;5;5;Pro forma;F29;0,0;0;Conforme
+16;Tabela 8;5;6;Pro forma;G29;0,0;0;Conforme
+16;Tabela 8;5;7;Pro forma;H29;0,0;0;Conforme
+16;Tabela 8;6;1;Pro forma;B30;250,8;250.821;Conforme
+16;Tabela 8;6;2;Pro forma;C30;231,6;231.62099999999998;Conforme
+16;Tabela 8;6;3;Pro forma;D30;228,3;228.25911032931538;Conforme
+16;Tabela 8;6;4;Pro forma;E30;232,3;232.3172697467984;Conforme
+16;Tabela 8;6;5;Pro forma;F30;240,1;240.13464708831913;Conforme
+16;Tabela 8;6;6;Pro forma;G30;250,5;250.4604615802044;Conforme
+16;Tabela 8;6;7;Pro forma;H30;285,9;285.9324615802044;Conforme
+16;Tabela 8;7;1;Pro forma;B31;0,0;0.0;Conforme
+16;Tabela 8;7;2;Pro forma;C31;0,0;0.0;Conforme
+16;Tabela 8;7;3;Pro forma;D31;0,0;0.0;Conforme
+16;Tabela 8;7;4;Pro forma;E31;0,0;-2.842170943040401e-14;Conforme
+16;Tabela 8;7;5;Pro forma;F31;0,0;-2.842170943040401e-14;Conforme
+16;Tabela 8;7;6;Pro forma;G31;0,0;-2.842170943040401e-14;Conforme
+16;Tabela 8;7;7;Pro forma;H31;0,0;-5.684341886080802e-14;Conforme
+17;Dados 345;;;Viabilidade;B11;R$ -1,73 mi;-1.7311698469451713;Conforme
+17;Dados 346;;;Financiamento;C20;0,40×;0.40320986296106137;Conforme
+17;Tabela 8;1;1;Fluxo base;B20;-48,00;-48;Conforme
+17;Tabela 8;1;2;Fluxo base;C20;5,06;5.0580000000000025;Conforme
+17;Tabela 8;1;3;Fluxo base;D20;12,82;12.816000000000003;Conforme
+17;Tabela 8;1;4;Fluxo base;E20;16,97;16.974;Conforme
+17;Tabela 8;1;5;Fluxo base;F20;19,95;19.953000000000003;Conforme
+17;Tabela 8;1;6;Fluxo base;G20;35,47;35.472;Conforme
+17;Tabela 8;2;1;Fluxo conservador;B20;-48,00;-48;Conforme
+17;Tabela 8;2;2;Fluxo conservador;C20;4,00;3.9969;Conforme
+17;Tabela 8;2;3;Fluxo conservador;D20;10,59;10.5912;Conforme
+17;Tabela 8;2;4;Fluxo conservador;E20;14,13;14.125500000000004;Conforme
+17;Tabela 8;2;5;Fluxo conservador;F20;16,66;16.65765;Conforme
+17;Tabela 8;2;6;Fluxo conservador;G20;30,24;30.244799999999998;Conforme
+17;Tabela 8;3;1;Fluxo base;B18;0,00;0;Conforme
+17;Tabela 8;3;2;Fluxo base;C18;0,00;0;Conforme
+17;Tabela 8;3;3;Fluxo base;D18;0,00;0;Conforme
+17;Tabela 8;3;4;Fluxo base;E18;0,00;0;Conforme
+17;Tabela 8;3;5;Fluxo base;F18;0,00;0;Conforme
+17;Tabela 8;3;6;Fluxo base;G18;10,80;10.799999999999999;Conforme
+17;Tabela 8;4;1;Fluxo base;B19;0,00;0;Conforme
+17;Tabela 8;4;2;Fluxo base;C19;0,00;0;Conforme
+17;Tabela 8;4;3;Fluxo base;D19;0,00;0;Conforme
+17;Tabela 8;4;4;Fluxo base;E19;0,00;0;Conforme
+17;Tabela 8;4;5;Fluxo base;F19;0,00;0;Conforme
+17;Tabela 8;4;6;Fluxo base;G19;2,64;2.6399999999999997;Conforme
