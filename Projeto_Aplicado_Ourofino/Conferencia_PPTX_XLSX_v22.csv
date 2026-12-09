@@ -1,0 +1,471 @@
+﻿Slide;Elemento;Linha na tabela (base zero);Coluna (base zero);Aba;Célula;Texto no PowerPoint;Valor no Excel;Resultado
+1;Dados 7;;;Histórico;B5;R$ 1.224,99 mi;1224.992;Conforme
+1;Dados 8;;;Histórico;B47;73,6%;0.735656232857031;Conforme
+1;Dados 9;;;Histórico;B46;19,5%;0.19535671628974471;Conforme
+1;Tabela 14;1;2;Histórico;B29;901,2;901.173;Conforme
+1;Tabela 14;1;3;Histórico;C29;739,3;739.292;Conforme
+1;Tabela 14;2;2;Histórico;B30;172,4;172.377;Conforme
+1;Tabela 14;2;3;Histórico;C30;156,1;156.138;Conforme
+1;Tabela 14;3;2;Histórico;B31;151,4;151.442;Conforme
+1;Tabela 14;3;3;Histórico;C31;129,4;129.362;Conforme
+2;Dados 33;;;Histórico;B32;R$ 49,60 mi;49.598;Conforme
+2;Dados 34;;;Histórico;B56;18,0%;0.18;Conforme
+2;Dados 35;;;Histórico;B58;20,0%;0.2;Conforme
+2;Tabela 8;1;1;Histórico;B5;1.225,0;1224.992;Conforme
+2;Tabela 8;1;2;Histórico;C5;1.024,8;1024.792;Conforme
+2;Tabela 8;1;3;Histórico;E5;+19,5%;0.19535671628974471;Conforme
+2;Tabela 8;2;1;Histórico;B7;633,0;633.0169999999999;Conforme
+2;Tabela 8;2;2;Histórico;C7;517,7;517.685;Conforme
+2;Tabela 8;2;3;Histórico;E7;+22,3%;0.22278412548171178;Conforme
+2;Tabela 8;3;1;Histórico;B35;51,68%;0.5167519461351584;Conforme
+2;Tabela 8;3;2;Histórico;C35;50,52%;0.5051610473149674;Conforme
+2;Tabela 8;3;3;Histórico;E35;+1,16 p.p.;1.1590898820191042;Conforme
+2;Tabela 8;4;1;Histórico;B8;236,5;236.474;Conforme
+2;Tabela 8;4;2;Histórico;C8;186,8;186.832;Conforme
+2;Tabela 8;4;3;Histórico;E8;+26,6%;0.2657039479318317;Conforme
+2;Tabela 8;5;1;Histórico;B36;19,30%;0.19304126067762076;Conforme
+2;Tabela 8;5;2;Histórico;C36;18,23%;0.18231211797125663;Conforme
+2;Tabela 8;5;3;Histórico;E36;+1,07 p.p.;1.0729142706364132;Conforme
+2;Tabela 8;6;1;Histórico;B10;274,8;274.78;Conforme
+2;Tabela 8;6;2;Histórico;C10;224,5;224.515;Conforme
+2;Tabela 8;6;3;Histórico;E10;+22,4%;0.223882591363606;Conforme
+2;Tabela 8;7;1;Histórico;B37;22,43%;0.2243116689741647;Conforme
+2;Tabela 8;7;2;Histórico;C37;21,91%;0.21908348230665345;Conforme
+2;Tabela 8;7;3;Histórico;E37;+0,52 p.p.;0.5228186667511264;Conforme
+2;Tabela 8;8;1;Histórico;B11;222,3;222.311;Conforme
+2;Tabela 8;8;2;Histórico;C11;134,3;134.329;Conforme
+2;Tabela 8;8;3;Histórico;E11;+65,5%;0.6549739817909759;Conforme
+2;Tabela 8;9;1;Histórico;B38;18,15%;0.18147955251952666;Conforme
+2;Tabela 8;9;2;Histórico;C38;13,11%;0.13107928242999556;Conforme
+2;Tabela 8;9;3;Histórico;E38;+5,04 p.p.;5.0400270089531105;Conforme
+2;Tabela 8;10;1;Histórico;B42;14,20%;0.14197718514620436;Conforme
+2;Tabela 8;10;2;Histórico;C42;9,70%;0.09700904018614782;Conforme
+2;Tabela 8;10;3;Histórico;E42;+4,50 p.p.;4.496814496005654;Conforme
+2;Tabela 8;11;1;Histórico;B43;27,90%;0.27898481157848903;Conforme
+2;Tabela 8;11;2;Histórico;C43;17,76%;0.1775854387581486;Conforme
+2;Tabela 8;11;3;Histórico;E43;+10,14 p.p.;10.139937282034042;Conforme
+3;Dados 48;;;Histórico;B39;3,55×;3.553230717948896;Conforme
+3;Tabela 13;1;1;Histórico;B40;1,95×;1.9495820736261782;Conforme
+3;Tabela 13;1;2;Histórico;C40;1,96×;1.9614408713612699;Conforme
+3;Tabela 13;1;3;Histórico;E40;-0,6%;-0.006045962388283255;Conforme
+3;Tabela 13;2;1;Histórico;B39;3,55×;3.553230717948896;Conforme
+3;Tabela 13;2;2;Histórico;C39;3,06×;3.061210966335342;Conforme
+3;Tabela 13;2;3;Histórico;E39;+16,1%;0.16072716223232542;Conforme
+3;Tabela 8;1;1;Histórico;B13;1.023,3;1023.334;Conforme
+3;Tabela 8;1;2;Histórico;C13;891,6;891.593;Conforme
+3;Tabela 8;1;3;Histórico;E13;+14,8%;0.14775912327710072;Conforme
+3;Tabela 8;2;1;Histórico;B48;542,5;542.4879999999999;Conforme
+3;Tabela 8;2;2;Histórico;C48;493,1;493.11299999999994;Conforme
+3;Tabela 8;2;3;Histórico;E48;+10,0%;0.10012917931589715;Conforme
+3;Tabela 8;3;1;Histórico;B12;1.565,8;1565.822;Conforme
+3;Tabela 8;3;2;Histórico;C12;1.384,7;1384.706;Conforme
+3;Tabela 8;3;3;Histórico;E12;+13,1%;0.13079744003420224;Conforme
+3;Tabela 8;4;1;Histórico;B49;50,89%;0.5089065040598485;Conforme
+3;Tabela 8;4;2;Histórico;C49;54,63%;0.5462668609798759;Conforme
+3;Tabela 8;4;3;Histórico;E49;-3,74 p.p.;-3.736035692002737;Conforme
+3;Tabela 8;5;1;Histórico;B41;49,11%;0.49109349594015156;Conforme
+3;Tabela 8;5;2;Histórico;C41;45,37%;0.4537331390201242;Conforme
+3;Tabela 8;5;3;Histórico;E41;+3,74 p.p.;3.736035692002737;Conforme
+3;Tabela 8;6;1;Histórico;B44;238,8;238.76200000000003;Conforme
+3;Tabela 8;6;2;Histórico;C44;125,4;125.39699999999999;Conforme
+3;Tabela 8;6;3;Histórico;E44;+90,4%;0.9040487411979556;Conforme
+4;Ponte de caixa B10;;;Ponte de caixa;B10;+118,3;118.25099999999999;Conforme
+4;Ponte de caixa B13;;;Ponte de caixa;B13;−155,1;-155.13400000000001;Conforme
+4;Ponte de caixa B14;;;Ponte de caixa;B14;−41,8;-41.77;Conforme
+4;Ponte de caixa B17;;;Ponte de caixa;B17;−4,4;-4.397;Conforme
+4;Ponte de caixa B19;;;Ponte de caixa;B19;250,8;250.821;Conforme
+4;Ponte de caixa B5;;;Ponte de caixa;B5;234,0;233.957;Conforme
+4;Ponte de caixa B6;;;Ponte de caixa;B6;+99,9;99.914;Conforme
+4;Tabela 8;1;1;Histórico;B23;99,9;99.914;Conforme
+4;Tabela 8;1;2;Histórico;B24;-41,8;-41.77;Conforme
+4;Tabela 8;1;3;Histórico;B25;-40,6;-40.646;Conforme
+4;Tabela 8;1;4;Histórico;B45;58,1;58.144;Conforme
+4;Tabela 8;1;5;Histórico;B14;250,8;250.821;Conforme
+4;Tabela 8;2;1;Histórico;C23;73,9;73.936;Conforme
+4;Tabela 8;2;2;Histórico;C24;-42,9;-42.884;Conforme
+4;Tabela 8;2;3;Histórico;C25;-102,2;-102.167;Conforme
+4;Tabela 8;2;4;Histórico;C45;31,1;31.052000000000007;Conforme
+4;Tabela 8;2;5;Histórico;C14;234,0;233.957;Conforme
+4;Tabela 8;3;1;Histórico;E23;+35,1%;0.35135793118372627;Conforme
+4;Tabela 8;3;2;Histórico;E24;-2,6%;-0.02597705437925557;Conforme
+4;Tabela 8;3;3;Histórico;E25;-60,2%;-0.6021611675002692;Conforme
+4;Tabela 8;3;4;Histórico;E45;+87,2%;0.8724719824809992;Conforme
+4;Tabela 8;3;5;Histórico;E14;+7,2%;0.07208162183649125;Conforme
+5;Meta do caso;;;Premissas;B16;10%;0.1;Conforme
+6;Argentina 93;;;Viabilidade;B24;107,4;107.355;Conforme
+6;Argentina 94;;;Viabilidade;B5;+0,59;0.586392070740611;Conforme
+6;Argentina 95;;;Viabilidade;C19;−1,73;-1.7344517668721062;Conforme
+8;Argentina 99;;;Mercado;B6;-1,36%;-0.0136;Conforme
+8;Tabela Argentina 8;1;1;Mercado;B5;50,9;50.92079;Conforme
+8;Tabela Argentina 8;2;1;Mercado;B7;12,8;12.8;Conforme
+8;Tabela Argentina 8;3;1;Mercado;B8;11,4;11.448;Conforme
+9;Tabela Argentina 19;1;1;Viabilidade;B31;125;125;Conforme
+9;Tabela Argentina 19;1;2;Viabilidade;B32;610;609.9715909090909;Conforme
+9;Tabela Argentina 19;1;3;Premissas;B21;R$ 176 mil;176000;Conforme
+10;Argentina 111;;;CAPEX;B15;22,0;22.0;Conforme
+10;Argentina 112;;;Base com fabrica;G37;96,6;96.6195;Conforme
+10;Tabela Argentina 8;1;1;CAPEX;B5;0,00;0;Conforme
+10;Tabela Argentina 8;2;1;CAPEX;B6;1,00;1;Conforme
+10;Tabela Argentina 8;3;1;CAPEX;B7;1,50;1.5;Conforme
+10;Tabela Argentina 8;4;1;CAPEX;B8;0,50;0.5;Conforme
+10;Tabela Argentina 8;5;1;CAPEX;B9;0,25;0.25;Conforme
+10;Tabela Argentina 8;6;1;CAPEX;B10;0,35;0.35;Conforme
+10;Tabela Argentina 8;7;1;CAPEX;B11;0,40;0.4;Conforme
+10;Tabela Argentina 8;8;1;CAPEX;B12;4,00;4.0;Conforme
+11;Tabela Argentina 8;1;1;DRE projeto R$;B5;22,00;22.0;Conforme
+11;Tabela Argentina 8;1;2;DRE projeto R$;C5;39,60;39.6;Conforme
+11;Tabela Argentina 8;1;3;DRE projeto R$;D5;59,84;59.84;Conforme
+11;Tabela Argentina 8;1;4;DRE projeto R$;E5;80,96;80.96;Conforme
+11;Tabela Argentina 8;1;5;DRE projeto R$;F5;107,36;107.355;Conforme
+11;Tabela Argentina 8;2;2;DRE projeto R$;C6;80,0%;0.8;Conforme
+11;Tabela Argentina 8;2;3;DRE projeto R$;D6;51,1%;0.5111111111111111;Conforme
+11;Tabela Argentina 8;2;4;DRE projeto R$;E6;35,3%;0.3529411764705881;Conforme
+11;Tabela Argentina 8;2;5;DRE projeto R$;F6;32,6%;0.3260251976284587;Conforme
+11;Tabela Argentina 8;3;1;DRE projeto R$;B7;13,64;13.64;Conforme
+11;Tabela Argentina 8;3;2;DRE projeto R$;C7;24,55;24.552000000000003;Conforme
+11;Tabela Argentina 8;3;3;DRE projeto R$;D7;37,10;37.1008;Conforme
+11;Tabela Argentina 8;3;4;DRE projeto R$;E7;43,88;43.88032;Conforme
+11;Tabela Argentina 8;3;5;DRE projeto R$;F7;54,00;53.999565;Conforme
+11;Tabela Argentina 8;4;1;DRE projeto R$;B8;8,36;8.36;Conforme
+11;Tabela Argentina 8;4;2;DRE projeto R$;C8;15,05;15.047999999999998;Conforme
+11;Tabela Argentina 8;4;3;DRE projeto R$;D8;22,74;22.7392;Conforme
+11;Tabela Argentina 8;4;4;DRE projeto R$;E8;37,08;37.079679999999996;Conforme
+11;Tabela Argentina 8;4;5;DRE projeto R$;F8;53,36;53.355435;Conforme
+11;Tabela Argentina 8;5;1;DRE projeto R$;B9;38,0%;0.38;Conforme
+11;Tabela Argentina 8;5;2;DRE projeto R$;C9;38,0%;0.37999999999999995;Conforme
+11;Tabela Argentina 8;5;3;DRE projeto R$;D9;38,0%;0.38;Conforme
+11;Tabela Argentina 8;5;4;DRE projeto R$;E9;45,8%;0.45799999999999996;Conforme
+11;Tabela Argentina 8;5;5;DRE projeto R$;F9;49,7%;0.497;Conforme
+11;Tabela Argentina 8;6;1;DRE projeto R$;B10;1,49;1.4850000000000008;Conforme
+11;Tabela Argentina 8;6;2;DRE projeto R$;C10;5,04;5.037999999999997;Conforme
+11;Tabela Argentina 8;6;3;DRE projeto R$;D10;9,33;9.330200000000001;Conforme
+11;Tabela Argentina 8;6;4;DRE projeto R$;E10;16,88;16.88368;Conforme
+11;Tabela Argentina 8;6;5;DRE projeto R$;F10;28,32;28.319935000000008;Conforme
+11;Tabela Argentina 8;7;1;DRE projeto R$;B11;6,8%;0.06750000000000003;Conforme
+11;Tabela Argentina 8;7;2;DRE projeto R$;C11;12,7%;0.12722222222222215;Conforme
+11;Tabela Argentina 8;7;3;DRE projeto R$;D11;15,6%;0.15591911764705882;Conforme
+11;Tabela Argentina 8;7;4;DRE projeto R$;E11;20,9%;0.20854347826086955;Conforme
+11;Tabela Argentina 8;7;5;DRE projeto R$;F11;26,4%;0.2637970751245867;Conforme
+11;Tabela Argentina 8;8;1;DRE projeto R$;B12;0,00;0.0;Conforme
+11;Tabela Argentina 8;8;2;DRE projeto R$;C12;0,00;0.0;Conforme
+11;Tabela Argentina 8;8;3;DRE projeto R$;D12;0,00;0.0;Conforme
+11;Tabela Argentina 8;8;4;DRE projeto R$;E12;2,20;2.2;Conforme
+11;Tabela Argentina 8;8;5;DRE projeto R$;F12;2,20;2.2;Conforme
+11;Tabela Argentina 8;9;1;DRE projeto R$;B13;1,49;1.4850000000000008;Conforme
+11;Tabela Argentina 8;9;2;DRE projeto R$;C13;5,04;5.037999999999997;Conforme
+11;Tabela Argentina 8;9;3;DRE projeto R$;D13;9,33;9.330200000000001;Conforme
+11;Tabela Argentina 8;9;4;DRE projeto R$;E13;14,68;14.683679999999999;Conforme
+11;Tabela Argentina 8;9;5;DRE projeto R$;F13;26,12;26.119935000000005;Conforme
+11;Tabela Argentina 8;10;1;DRE projeto R$;B14;0,50;0.5049000000000002;Conforme
+11;Tabela Argentina 8;10;2;DRE projeto R$;C14;1,71;1.712919999999999;Conforme
+11;Tabela Argentina 8;10;3;DRE projeto R$;D14;3,17;3.1722680000000003;Conforme
+11;Tabela Argentina 8;10;4;DRE projeto R$;E14;4,99;4.9924512;Conforme
+11;Tabela Argentina 8;10;5;DRE projeto R$;F14;8,88;8.880777900000004;Conforme
+11;Tabela Argentina 8;11;1;DRE projeto R$;B15;0,98;0.9801000000000004;Conforme
+11;Tabela Argentina 8;11;2;DRE projeto R$;C15;3,33;3.325079999999998;Conforme
+11;Tabela Argentina 8;11;3;DRE projeto R$;D15;6,16;6.157932;Conforme
+11;Tabela Argentina 8;11;4;DRE projeto R$;E15;9,69;9.6912288;Conforme
+11;Tabela Argentina 8;11;5;DRE projeto R$;F15;17,24;17.239157100000003;Conforme
+12;Argentina 209;;;Viabilidade;B10;1,20;1.2008410958904108;Conforme
+12;Argentina 210;;;Viabilidade;C10;4,56;4.5586077808219185;Conforme
+12;Tabela Argentina 8;1;1;Base com fabrica;B20;−0,75;-0.75;Conforme
+12;Tabela Argentina 8;1;2;Base com fabrica;C20;0,18;0.17820000000000008;Conforme
+12;Tabela Argentina 8;1;3;Base com fabrica;D20;0,60;0.6045599999999997;Conforme
+12;Tabela Argentina 8;1;4;Base com fabrica;E20;1,12;1.119624;Conforme
+12;Tabela Argentina 8;1;5;Base com fabrica;F20;1,76;1.7620415999999999;Conforme
+12;Tabela Argentina 8;1;6;Base com fabrica;G20;3,13;3.1343922000000006;Conforme
+12;Tabela Argentina 8;2;1;Base com fabrica;B17;0,00;0;Conforme
+12;Tabela Argentina 8;2;2;Base com fabrica;C17;0,00;0;Conforme
+12;Tabela Argentina 8;2;3;Base com fabrica;D17;0,00;0;Conforme
+12;Tabela Argentina 8;2;4;Base com fabrica;E17;0,00;0;Conforme
+12;Tabela Argentina 8;2;5;Base com fabrica;F17;0,40;0.4;Conforme
+12;Tabela Argentina 8;2;6;Base com fabrica;G17;0,40;0.4;Conforme
+12;Tabela Argentina 8;3;1;Base com fabrica;B26;0,00;0.0;Conforme
+12;Tabela Argentina 8;3;2;Base com fabrica;C26;0,63;0.6290410958904109;Conforme
+12;Tabela Argentina 8;3;3;Base com fabrica;D26;0,50;0.5032328767123289;Conforme
+12;Tabela Argentina 8;3;4;Base com fabrica;E26;0,58;0.5787178082191784;Conforme
+12;Tabela Argentina 8;3;5;Base com fabrica;F26;0,54;0.5409665753424653;Conforme
+12;Tabela Argentina 8;3;6;Base com fabrica;G26;0,69;0.6924831382316312;Conforme
+12;Tabela Argentina 8;4;1;Base com fabrica;B27;−0,75;-0.75;Conforme
+12;Tabela Argentina 8;4;2;Base com fabrica;C27;−0,45;-0.4508410958904108;Conforme
+12;Tabela Argentina 8;4;3;Base com fabrica;D27;0,10;0.1013271232876708;Conforme
+12;Tabela Argentina 8;4;4;Base com fabrica;E27;0,54;0.5409061917808216;Conforme
+12;Tabela Argentina 8;4;5;Base com fabrica;F27;1,62;1.6210750246575345;Conforme
+12;Tabela Argentina 8;4;6;Base com fabrica;G27;2,84;2.8419090617683693;Conforme
+12;Tabela Argentina 8;5;1;Base com fabrica;B28;0,00;0;Conforme
+12;Tabela Argentina 8;5;2;Base com fabrica;C28;0,00;0;Conforme
+12;Tabela Argentina 8;5;3;Base com fabrica;D28;0,00;0;Conforme
+12;Tabela Argentina 8;5;4;Base com fabrica;E28;4,00;4.0;Conforme
+12;Tabela Argentina 8;5;5;Base com fabrica;F28;0,08;0.08;Conforme
+12;Tabela Argentina 8;5;6;Base com fabrica;G28;0,10;0.1;Conforme
+12;Tabela Argentina 8;6;1;Base com fabrica;B29;−0,75;-0.75;Conforme
+12;Tabela Argentina 8;6;2;Base com fabrica;C29;−0,45;-0.4508410958904108;Conforme
+12;Tabela Argentina 8;6;3;Base com fabrica;D29;0,10;0.1013271232876708;Conforme
+12;Tabela Argentina 8;6;4;Base com fabrica;E29;−3,46;-3.4590938082191784;Conforme
+12;Tabela Argentina 8;6;5;Base com fabrica;F29;1,54;1.5410750246575344;Conforme
+12;Tabela Argentina 8;6;6;Base com fabrica;G29;2,74;2.7419090617683692;Conforme
+12;Tabela Argentina 8;7;1;Base distribuicao;B29;−0,75;-0.75;Conforme
+12;Tabela Argentina 8;7;2;Base distribuicao;C29;−0,45;-0.4508410958904108;Conforme
+12;Tabela Argentina 8;7;3;Base distribuicao;D29;0,10;0.1013271232876708;Conforme
+12;Tabela Argentina 8;7;4;Base distribuicao;E29;0,54;0.5409061917808216;Conforme
+12;Tabela Argentina 8;7;5;Base distribuicao;F29;1,06;1.0603765479452067;Conforme
+12;Tabela Argentina 8;7;6;Base distribuicao;G29;1,63;1.6314216488169362;Conforme
+13;Tabela Argentina 8;1;1;Cenarios;D23;65,45;65.45;Conforme
+13;Tabela Argentina 8;1;2;Cenarios;B23;107,36;107.355;Conforme
+13;Tabela Argentina 8;1;3;Cenarios;C23;139,32;139.315;Conforme
+13;Tabela Argentina 8;2;1;Viabilidade;F15;6,1%;0.06096595407759304;Conforme
+13;Tabela Argentina 8;2;2;Viabilidade;B15;10,0%;0.1;Conforme
+13;Tabela Argentina 8;2;3;Viabilidade;D15;13,0%;0.12977038796516233;Conforme
+13;Tabela Argentina 8;3;1;Viabilidade;F5;−2,18;-2.1788248822542644;Conforme
+13;Tabela Argentina 8;3;2;Viabilidade;B5;+0,59;0.586392070740611;Conforme
+13;Tabela Argentina 8;3;3;Viabilidade;D5;+3,35;3.3546297881061777;Conforme
+13;Tabela Argentina 8;4;2;Viabilidade;C5;−1,15;-1.1480596961314953;Conforme
+13;Tabela Argentina 8;4;3;Viabilidade;E5;+3,34;3.338811688543333;Conforme
+13;Tabela Argentina 8;5;2;Viabilidade;C19;−1,73;-1.7344517668721062;Conforme
+13;Tabela Argentina 8;5;3;Viabilidade;E19;−0,02;-0.015818099562844523;Conforme
+13;Tabela Argentina 8;6;1;Viabilidade;F7;-74,4%;-0.7443200337935225;Conforme
+13;Tabela Argentina 8;6;2;Viabilidade;B7;30,6%;0.3062876566485865;Conforme
+13;Tabela Argentina 8;6;3;Viabilidade;D7;79,7%;0.7971448535175709;Conforme
+13;Tabela Argentina 8;7;1;Viabilidade;F8;Não atingido;Não atingido;Conforme
+13;Tabela Argentina 8;7;2;Viabilidade;B8;3,53 anos;3.526801334775261;Conforme
+13;Tabela Argentina 8;7;3;Viabilidade;D8;2,24 anos;2.236394465583036;Conforme
+13;Tabela Argentina 8;8;1;Viabilidade;F9;Não atingido;Não atingido;Conforme
+13;Tabela Argentina 8;8;2;Viabilidade;B9;4,21 anos;4.211954711660462;Conforme
+13;Tabela Argentina 8;8;3;Viabilidade;D9;2,51 anos;2.512801103152849;Conforme
+14;Tabela Argentina 8;1;1;Financiamento;B7;4,00;4.0;Conforme
+14;Tabela Argentina 8;1;2;Financiamento;C7;2,00;2.0;Conforme
+14;Tabela Argentina 8;2;2;Financiamento;C8;12,0%;0.12;Conforme
+14;Tabela Argentina 8;3;2;Financiamento;C9;48;48;Conforme
+14;Tabela Argentina 8;4;2;Financiamento;C11;0,50;0.4992299144310741;Conforme
+14;Tabela Argentina 8;5;1;Financiamento;B13;225,7;225.74865720547945;Conforme
+14;Tabela Argentina 8;5;2;Financiamento;C13;236,7;236.74865720547945;Conforme
+14;Tabela Argentina 9;1;1;PF com fabrica;B5;250,8;250.821;Conforme
+14;Tabela Argentina 9;1;2;PF distribuicao;F5;247,7;247.74865720547945;Conforme
+14;Tabela Argentina 9;1;3;PF com fabrica;F5;225,7;225.74865720547945;Conforme
+14;Tabela Argentina 9;2;1;PF com fabrica;B32;3,55×;3.553230717948896;Conforme
+14;Tabela Argentina 9;2;2;PF distribuicao;F32;3,55×;3.5482567997524774;Conforme
+14;Tabela Argentina 9;2;3;PF com fabrica;F32;3,47×;3.472668511780228;Conforme
+14;Tabela Argentina 9;3;1;PF com fabrica;B33;49,11%;0.49109349594015156;Conforme
+14;Tabela Argentina 9;3;2;PF distribuicao;F33;49,01%;0.4901026716382266;Conforme
+14;Tabela Argentina 9;3;3;PF com fabrica;F33;49,01%;0.4901026716382266;Conforme
+15;Tabela Argentina 20;1;0;Premissas;B18;66,0;66;Conforme
+15;Tabela Argentina 20;1;1;Premissas;B15;200;200;Conforme
+17;Tabela Argentina 8;1;1;Cenarios;B19;22,00;22.0;Conforme
+17;Tabela Argentina 8;1;2;Cenarios;C19;28,05;28.05;Conforme
+17;Tabela Argentina 8;1;3;Cenarios;D19;13,86;13.86;Conforme
+17;Tabela Argentina 8;2;1;Cenarios;B6;62,0%;0.62;Conforme
+17;Tabela Argentina 8;2;2;Cenarios;C6;60,0%;0.6;Conforme
+17;Tabela Argentina 8;2;3;Cenarios;D6;66,0%;0.66;Conforme
+17;Tabela Argentina 8;3;1;Cenarios;B7;49,0%;0.49;Conforme
+17;Tabela Argentina 8;3;2;Cenarios;C7;42,0%;0.42;Conforme
+17;Tabela Argentina 8;3;3;Cenarios;D7;56,0%;0.56;Conforme
+17;Tabela Argentina 8;4;1;Cenarios;B9;45;45;Conforme
+17;Tabela Argentina 8;4;2;Cenarios;C9;40;40;Conforme
+17;Tabela Argentina 8;4;3;Cenarios;D9;60;60;Conforme
+17;Tabela Argentina 8;5;1;Cenarios;B10;50;50;Conforme
+17;Tabela Argentina 8;5;2;Cenarios;C10;46;46;Conforme
+17;Tabela Argentina 8;5;3;Cenarios;D10;65;65;Conforme
+17;Tabela Argentina 8;6;1;Cenarios;B12;30;30;Conforme
+17;Tabela Argentina 8;6;2;Cenarios;C12;30;30;Conforme
+17;Tabela Argentina 8;6;3;Cenarios;D12;25;25;Conforme
+17;Tabela Argentina 8;7;1;Cenarios;B13;4,00;4.0;Conforme
+17;Tabela Argentina 8;7;2;Cenarios;C13;3,40;3.4;Conforme
+17;Tabela Argentina 8;7;3;Cenarios;D13;0,00;0;Conforme
+17;Tabela Argentina 9;1;0;Premissas;B6;34,0%;0.34;Conforme
+17;Tabela Argentina 9;1;1;Premissas;B7;5,50;5.5;Conforme
+17;Tabela Argentina 9;1;2;Premissas;B9;10;10;Conforme
+17;Tabela Argentina 9;1;3;Premissas;B19;9;9;Conforme
+17;Tabela Argentina 9;1;4;Premissas;B20;12;12;Conforme
+18;Argentina 301;;;Viabilidade;B27;1,17;1.169602708336948;Conforme
+18;Tabela Argentina 8;1;1;Viabilidade;B5;+0,59;0.586392070740611;Conforme
+18;Tabela Argentina 8;1;2;Viabilidade;C5;−1,15;-1.1480596961314953;Conforme
+18;Tabela Argentina 8;1;3;Viabilidade;D5;+3,35;3.3546297881061777;Conforme
+18;Tabela Argentina 8;1;4;Viabilidade;E5;+3,34;3.338811688543333;Conforme
+18;Tabela Argentina 8;2;1;Viabilidade;B6;+1,99;1.9864606397909734;Conforme
+18;Tabela Argentina 8;2;2;Viabilidade;C6;+1,20;1.19700910854577;Conforme
+18;Tabela Argentina 8;2;3;Viabilidade;D6;+4,92;4.924611859991432;Conforme
+18;Tabela Argentina 8;2;4;Viabilidade;E6;+5,67;5.673956294990004;Conforme
+18;Tabela Argentina 8;3;1;Viabilidade;B7;30,6%;0.3062876566485865;Conforme
+18;Tabela Argentina 8;3;2;Viabilidade;C7;-2,7%;-0.026825624567087425;Conforme
+18;Tabela Argentina 8;3;3;Viabilidade;D7;79,7%;0.7971448535175709;Conforme
+18;Tabela Argentina 8;3;4;Viabilidade;E7;64,6%;0.6460600891189154;Conforme
+18;Tabela Argentina 8;4;1;Viabilidade;B8;3,53 anos;3.526801334775261;Conforme
+18;Tabela Argentina 8;4;2;Viabilidade;C8;Não atingido;Não atingido;Conforme
+18;Tabela Argentina 8;4;3;Viabilidade;D8;2,24 anos;2.236394465583036;Conforme
+18;Tabela Argentina 8;4;4;Viabilidade;E8;3,50 anos;3.4973511528033163;Conforme
+18;Tabela Argentina 8;5;1;Viabilidade;B9;4,21 anos;4.211954711660462;Conforme
+18;Tabela Argentina 8;5;2;Viabilidade;C9;Não atingido;Não atingido;Conforme
+18;Tabela Argentina 8;5;3;Viabilidade;D9;2,51 anos;2.512801103152849;Conforme
+18;Tabela Argentina 8;5;4;Viabilidade;E9;3,70 anos;3.6973057220917154;Conforme
+18;Tabela Argentina 8;6;1;Viabilidade;B10;1,20;1.2008410958904108;Conforme
+18;Tabela Argentina 8;6;2;Viabilidade;C10;4,56;4.5586077808219185;Conforme
+18;Tabela Argentina 8;6;3;Viabilidade;D10;0,99;0.9942410958904108;Conforme
+18;Tabela Argentina 8;6;4;Viabilidade;E10;2,20;2.196534246575343;Conforme
+19;Tabela Argentina 8;1;1;PF com fabrica;B5;250,8;250.821;Conforme
+19;Tabela Argentina 8;1;2;PF com fabrica;C5;246,7;246.696;Conforme
+19;Tabela Argentina 8;1;3;PF com fabrica;D5;244,2;244.21637397260275;Conforme
+19;Tabela Argentina 8;1;4;PF com fabrica;E5;244,8;244.7736731506849;Conforme
+19;Tabela Argentina 8;1;5;PF com fabrica;F5;225,7;225.74865720547945;Conforme
+19;Tabela Argentina 8;1;6;PF com fabrica;G5;234,2;234.2245698410959;Conforme
+19;Tabela Argentina 8;1;7;PF com fabrica;H5;249,3;249.30506968082193;Conforme
+19;Tabela Argentina 8;2;1;PF com fabrica;B6;1.023,3;1023.334;Conforme
+19;Tabela Argentina 8;2;2;PF com fabrica;C6;1.019,2;1019.209;Conforme
+19;Tabela Argentina 8;2;3;PF com fabrica;D6;1.021,3;1021.3101958904108;Conforme
+19;Tabela Argentina 8;2;4;PF com fabrica;E6;1.025,5;1025.5321526027396;Conforme
+19;Tabela Argentina 8;2;5;PF com fabrica;F6;1.010,7;1010.7214928219178;Conforme
+19;Tabela Argentina 8;2;6;PF com fabrica;G6;1.022,7;1022.7299424438355;Conforme
+19;Tabela Argentina 8;2;7;PF com fabrica;H6;1.042,5;1042.4508183109588;Conforme
+19;Tabela Argentina 8;3;1;PF com fabrica;B7;542,5;542.4879999999999;Conforme
+19;Tabela Argentina 8;3;2;PF com fabrica;C7;542,5;542.4879999999999;Conforme
+19;Tabela Argentina 8;3;3;PF com fabrica;D7;542,5;542.4879999999999;Conforme
+19;Tabela Argentina 8;3;4;PF com fabrica;E7;542,5;542.4879999999999;Conforme
+19;Tabela Argentina 8;3;5;PF com fabrica;F7;564,5;564.4879999999999;Conforme
+19;Tabela Argentina 8;3;6;PF com fabrica;G7;562,7;562.728;Conforme
+19;Tabela Argentina 8;3;7;PF com fabrica;H7;561,1;561.078;Conforme
+19;Tabela Argentina 8;4;1;PF com fabrica;B8;1.565,8;1565.822;Conforme
+19;Tabela Argentina 8;4;2;PF com fabrica;C8;1.561,7;1561.697;Conforme
+19;Tabela Argentina 8;4;3;PF com fabrica;D8;1.563,8;1563.7981958904106;Conforme
+19;Tabela Argentina 8;4;4;PF com fabrica;E8;1.568,0;1568.0201526027395;Conforme
+19;Tabela Argentina 8;4;5;PF com fabrica;F8;1.575,2;1575.2094928219176;Conforme
+19;Tabela Argentina 8;4;6;PF com fabrica;G8;1.585,5;1585.4579424438355;Conforme
+19;Tabela Argentina 8;4;7;PF com fabrica;H8;1.603,5;1603.5288183109587;Conforme
+19;Tabela Argentina 8;5;1;PF com fabrica;B9;288,0;288.001;Conforme
+19;Tabela Argentina 8;5;2;PF com fabrica;C9;288,0;288.001;Conforme
+19;Tabela Argentina 8;5;3;PF com fabrica;D9;289,1;289.12209589041095;Conforme
+19;Tabela Argentina 8;5;4;PF com fabrica;E9;290,0;290.0189726027397;Conforme
+19;Tabela Argentina 8;5;5;PF com fabrica;F9;291,1;291.05038082191777;Conforme
+19;Tabela Argentina 8;5;6;PF com fabrica;G9;291,6;291.6076016438356;Conforme
+19;Tabela Argentina 8;5;7;PF com fabrica;H9;292,4;292.4393204109589;Conforme
+19;Tabela Argentina 8;6;1;PF com fabrica;B10;481,0;480.964;Conforme
+19;Tabela Argentina 8;6;2;PF com fabrica;C10;481,0;480.964;Conforme
+19;Tabela Argentina 8;6;3;PF com fabrica;D10;481,0;480.964;Conforme
+19;Tabela Argentina 8;6;4;PF com fabrica;E10;481,0;480.964;Conforme
+19;Tabela Argentina 8;6;5;PF com fabrica;F10;481,0;480.964;Conforme
+19;Tabela Argentina 8;6;6;PF com fabrica;G10;481,0;480.964;Conforme
+19;Tabela Argentina 8;6;7;PF com fabrica;H10;481,0;480.964;Conforme
+19;Tabela Argentina 8;7;1;PF com fabrica;B11;796,9;796.857;Conforme
+19;Tabela Argentina 8;7;2;PF com fabrica;C11;792,7;792.732;Conforme
+19;Tabela Argentina 8;7;3;PF com fabrica;D11;793,7;793.7121;Conforme
+19;Tabela Argentina 8;7;4;PF com fabrica;E11;797,0;797.03718;Conforme
+19;Tabela Argentina 8;7;5;PF com fabrica;F11;803,2;803.1951120000001;Conforme
+19;Tabela Argentina 8;7;6;PF com fabrica;G11;812,9;812.8863408000002;Conforme
+19;Tabela Argentina 8;7;7;PF com fabrica;H11;830,1;830.1254979000003;Conforme
+19;Tabela Argentina 8;8;1;PF com fabrica;B12;0,0;0.0;Conforme
+19;Tabela Argentina 8;8;2;PF com fabrica;C12;0,0;0.0;Conforme
+19;Tabela Argentina 8;8;3;PF com fabrica;D12;0,0;-2.2737367544323206e-13;Conforme
+19;Tabela Argentina 8;8;4;PF com fabrica;E12;0,0;-2.2737367544323206e-13;Conforme
+19;Tabela Argentina 8;8;5;PF com fabrica;F12;0,0;-2.2737367544323206e-13;Conforme
+19;Tabela Argentina 8;8;6;PF com fabrica;G12;0,0;-2.2737367544323206e-13;Conforme
+19;Tabela Argentina 8;8;7;PF com fabrica;H12;0,0;-2.2737367544323206e-13;Conforme
+20;Tabela Argentina 8;1;1;PF com fabrica;B14;1.225,0;1224.992;Conforme
+20;Tabela Argentina 8;1;2;PF com fabrica;C14;0,0;0.0;Conforme
+20;Tabela Argentina 8;1;3;PF com fabrica;D14;1.247,0;1246.992;Conforme
+20;Tabela Argentina 8;1;4;PF com fabrica;E14;1.264,6;1264.5919999999999;Conforme
+20;Tabela Argentina 8;1;5;PF com fabrica;F14;1.284,8;1284.8319999999999;Conforme
+20;Tabela Argentina 8;1;6;PF com fabrica;G14;1.306,0;1305.952;Conforme
+20;Tabela Argentina 8;1;7;PF com fabrica;H14;1.332,3;1332.347;Conforme
+20;Tabela Argentina 8;2;1;PF com fabrica;B15;592,0;591.975;Conforme
+20;Tabela Argentina 8;2;2;PF com fabrica;C15;0,0;0.0;Conforme
+20;Tabela Argentina 8;2;3;PF com fabrica;D15;605,6;605.615;Conforme
+20;Tabela Argentina 8;2;4;PF com fabrica;E15;616,5;616.527;Conforme
+20;Tabela Argentina 8;2;5;PF com fabrica;F15;629,1;629.0758000000001;Conforme
+20;Tabela Argentina 8;2;6;PF com fabrica;G15;635,9;635.85532;Conforme
+20;Tabela Argentina 8;2;7;PF com fabrica;H15;646,0;645.974565;Conforme
+20;Tabela Argentina 8;3;1;PF com fabrica;B16;633,0;633.0169999999999;Conforme
+20;Tabela Argentina 8;3;2;PF com fabrica;C16;0,0;0.0;Conforme
+20;Tabela Argentina 8;3;3;PF com fabrica;D16;641,4;641.377;Conforme
+20;Tabela Argentina 8;3;4;PF com fabrica;E16;648,1;648.0649999999998;Conforme
+20;Tabela Argentina 8;3;5;PF com fabrica;F16;655,8;655.7561999999998;Conforme
+20;Tabela Argentina 8;3;6;PF com fabrica;G16;670,1;670.09668;Conforme
+20;Tabela Argentina 8;3;7;PF com fabrica;H16;686,4;686.372435;Conforme
+20;Tabela Argentina 8;4;1;PF com fabrica;B17;274,8;274.78;Conforme
+20;Tabela Argentina 8;4;2;PF com fabrica;C17;−4,1;-4.125;Conforme
+20;Tabela Argentina 8;4;3;PF com fabrica;D17;276,3;276.265;Conforme
+20;Tabela Argentina 8;4;4;PF com fabrica;E17;279,8;279.818;Conforme
+20;Tabela Argentina 8;4;5;PF com fabrica;F17;284,1;284.11019999999996;Conforme
+20;Tabela Argentina 8;4;6;PF com fabrica;G17;291,7;291.66368;Conforme
+20;Tabela Argentina 8;4;7;PF com fabrica;H17;303,1;303.09993499999996;Conforme
+20;Tabela Argentina 8;5;1;PF com fabrica;B18;38,3;38.306;Conforme
+20;Tabela Argentina 8;5;2;PF com fabrica;C18;0,0;0.0;Conforme
+20;Tabela Argentina 8;5;3;PF com fabrica;D18;38,3;38.306;Conforme
+20;Tabela Argentina 8;5;4;PF com fabrica;E18;38,3;38.306;Conforme
+20;Tabela Argentina 8;5;5;PF com fabrica;F18;38,3;38.306;Conforme
+20;Tabela Argentina 8;5;6;PF com fabrica;G18;40,5;40.506;Conforme
+20;Tabela Argentina 8;5;7;PF com fabrica;H18;40,5;40.506;Conforme
+20;Tabela Argentina 8;6;1;PF com fabrica;B19;236,5;236.474;Conforme
+20;Tabela Argentina 8;6;2;PF com fabrica;C19;−4,1;-4.125;Conforme
+20;Tabela Argentina 8;6;3;PF com fabrica;D19;238,0;237.959;Conforme
+20;Tabela Argentina 8;6;4;PF com fabrica;E19;241,5;241.512;Conforme
+20;Tabela Argentina 8;6;5;PF com fabrica;F19;245,8;245.80419999999998;Conforme
+20;Tabela Argentina 8;6;6;PF com fabrica;G19;251,2;251.15768;Conforme
+20;Tabela Argentina 8;6;7;PF com fabrica;H19;262,6;262.593935;Conforme
+20;Tabela Argentina 8;7;1;PF com fabrica;B20;−17,2;-17.209;Conforme
+20;Tabela Argentina 8;7;2;PF com fabrica;C20;0,0;0;Conforme
+20;Tabela Argentina 8;7;3;PF com fabrica;D20;−17,2;-17.209;Conforme
+20;Tabela Argentina 8;7;4;PF com fabrica;E20;−17,2;-17.209;Conforme
+20;Tabela Argentina 8;7;5;PF com fabrica;F20;−17,2;-17.209;Conforme
+20;Tabela Argentina 8;7;6;PF com fabrica;G20;−17,2;-17.209;Conforme
+20;Tabela Argentina 8;7;7;PF com fabrica;H20;−17,2;-17.209;Conforme
+20;Tabela Argentina 8;8;1;PF com fabrica;B21;−3,0;-3.0460000000000207;Conforme
+20;Tabela Argentina 8;8;2;PF com fabrica;C21;0,0;0.0;Conforme
+20;Tabela Argentina 8;8;3;PF com fabrica;D21;75,1;75.055;Conforme
+20;Tabela Argentina 8;8;4;PF com fabrica;E21;76,3;76.26302;Conforme
+20;Tabela Argentina 8;8;5;PF com fabrica;F21;77,7;77.722368;Conforme
+20;Tabela Argentina 8;8;6;PF com fabrica;G21;79,5;79.5425512;Conforme
+20;Tabela Argentina 8;8;7;PF com fabrica;H21;83,4;83.4308779;Conforme
+20;Tabela Argentina 8;9;1;PF com fabrica;B22;222,3;222.311;Conforme
+20;Tabela Argentina 8;9;2;PF com fabrica;C22;−4,1;-4.125;Conforme
+20;Tabela Argentina 8;9;3;PF com fabrica;D22;145,7;145.695;Conforme
+20;Tabela Argentina 8;9;4;PF com fabrica;E22;148,0;148.03998;Conforme
+20;Tabela Argentina 8;9;5;PF com fabrica;F22;150,9;150.87283199999996;Conforme
+20;Tabela Argentina 8;9;6;PF com fabrica;G22;154,4;154.40612879999998;Conforme
+20;Tabela Argentina 8;9;7;PF com fabrica;H22;162,0;161.9540571;Conforme
+21;Tabela Argentina 8;1;1;PF com fabrica;B24;234,0;233.957;Conforme
+21;Tabela Argentina 8;1;2;PF com fabrica;C24;250,8;250.821;Conforme
+21;Tabela Argentina 8;1;3;PF com fabrica;D24;246,7;246.696;Conforme
+21;Tabela Argentina 8;1;4;PF com fabrica;E24;244,2;244.21637397260275;Conforme
+21;Tabela Argentina 8;1;5;PF com fabrica;F24;244,8;244.7736731506849;Conforme
+21;Tabela Argentina 8;1;6;PF com fabrica;G24;225,7;225.74865720547945;Conforme
+21;Tabela Argentina 8;1;7;PF com fabrica;H24;234,2;234.2245698410959;Conforme
+21;Tabela Argentina 8;2;1;PF com fabrica;B25;99,9;99.914;Conforme
+21;Tabela Argentina 8;2;2;PF com fabrica;C25;−4,1;-4.125;Conforme
+21;Tabela Argentina 8;2;3;PF com fabrica;D25;180,5;180.5412739726027;Conforme
+21;Tabela Argentina 8;2;4;PF com fabrica;E25;183,6;183.57819917808217;Conforme
+21;Tabela Argentina 8;2;5;PF com fabrica;F25;186,0;185.9958840547945;Conforme
+21;Tabela Argentina 8;2;6;PF com fabrica;G25;191,9;191.93681263561643;Conforme
+21;Tabela Argentina 8;2;7;PF com fabrica;H25;198,7;198.65139983972603;Conforme
+21;Tabela Argentina 8;3;1;PF com fabrica;B26;−41,8;-41.77;Conforme
+21;Tabela Argentina 8;3;2;PF com fabrica;C26;0,0;0.0;Conforme
+21;Tabela Argentina 8;3;3;PF com fabrica;D26;−38,3;-38.306;Conforme
+21;Tabela Argentina 8;3;4;PF com fabrica;E26;−38,3;-38.306;Conforme
+21;Tabela Argentina 8;3;5;PF com fabrica;F26;−60,3;-60.306;Conforme
+21;Tabela Argentina 8;3;6;PF com fabrica;G26;−38,7;-38.745999999999995;Conforme
+21;Tabela Argentina 8;3;7;PF com fabrica;H26;−38,9;-38.855999999999995;Conforme
+21;Tabela Argentina 8;4;1;PF com fabrica;B27;−40,6;-40.646;Conforme
+21;Tabela Argentina 8;4;2;PF com fabrica;C27;0,0;0;Conforme
+21;Tabela Argentina 8;4;3;PF com fabrica;D27;−144,7;-144.71489999999997;Conforme
+21;Tabela Argentina 8;4;4;PF com fabrica;E27;−144,7;-144.71489999999997;Conforme
+21;Tabela Argentina 8;4;5;PF com fabrica;F27;−144,7;-144.71489999999997;Conforme
+21;Tabela Argentina 8;4;6;PF com fabrica;G27;−144,7;-144.71489999999997;Conforme
+21;Tabela Argentina 8;4;7;PF com fabrica;H27;−144,7;-144.71489999999997;Conforme
+21;Tabela Argentina 8;5;1;PF com fabrica;B28;−0,6;-0.634;Conforme
+21;Tabela Argentina 8;5;2;PF com fabrica;C28;0,0;0;Conforme
+21;Tabela Argentina 8;5;3;PF com fabrica;D28;0,0;0;Conforme
+21;Tabela Argentina 8;5;4;PF com fabrica;E28;0,0;0;Conforme
+21;Tabela Argentina 8;5;5;PF com fabrica;F28;0,0;0;Conforme
+21;Tabela Argentina 8;5;6;PF com fabrica;G28;0,0;0;Conforme
+21;Tabela Argentina 8;5;7;PF com fabrica;H28;0,0;0;Conforme
+21;Tabela Argentina 8;6;1;PF com fabrica;B29;250,8;250.821;Conforme
+21;Tabela Argentina 8;6;2;PF com fabrica;C29;246,7;246.696;Conforme
+21;Tabela Argentina 8;6;3;PF com fabrica;D29;244,2;244.21637397260272;Conforme
+21;Tabela Argentina 8;6;4;PF com fabrica;E29;244,8;244.77367315068497;Conforme
+21;Tabela Argentina 8;6;5;PF com fabrica;F29;225,7;225.74865720547942;Conforme
+21;Tabela Argentina 8;6;6;PF com fabrica;G29;234,2;234.22456984109593;Conforme
+21;Tabela Argentina 8;6;7;PF com fabrica;H29;249,3;249.30506968082196;Conforme
+21;Tabela Argentina 8;7;1;PF com fabrica;B30;0,0;0.0;Conforme
+21;Tabela Argentina 8;7;2;PF com fabrica;C30;0,0;0.0;Conforme
+21;Tabela Argentina 8;7;3;PF com fabrica;D30;0,0;-2.842170943040401e-14;Conforme
+21;Tabela Argentina 8;7;4;PF com fabrica;E30;0,0;5.684341886080802e-14;Conforme
+21;Tabela Argentina 8;7;5;PF com fabrica;F30;0,0;-2.842170943040401e-14;Conforme
+21;Tabela Argentina 8;7;6;PF com fabrica;G30;0,0;2.842170943040401e-14;Conforme
+21;Tabela Argentina 8;7;7;PF com fabrica;H30;0,0;2.842170943040401e-14;Conforme
